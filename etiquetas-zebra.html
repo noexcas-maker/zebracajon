@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Etiquetas Zebra — 25 × 25 mm</title>
+    <script>
+/* qrcode-generator 1.4.4 (MIT, Kazuhiko Arase) — inline para generar el QR sin internet */
+/**
+ * Minified by jsDelivr using Terser v5.37.0.
+ * Original file: /npm/qrcode-generator@1.4.4/qrcode.js
+ *
+ * Do NOT use SRI with dynamically generated files! More information: https://www.jsdelivr.com/using-sri-with-dynamic-files
+ */
+var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],f={},c=function(t,r){o=function(t){for(var r=new Array(t),e=0;e<t;e+=1){r[e]=new Array(t);for(var n=0;n<t;n+=1)r[e][n]=null}return r}(i=4*e+17),l(0,0),l(i-7,0),l(0,i-7),s(),h(),d(t,r),e>=7&&v(t),null==a&&(a=p(e,n,u)),w(a,r)},l=function(t,r){for(var e=-1;e<=7;e+=1)if(!(t+e<=-1||i<=t+e))for(var n=-1;n<=7;n+=1)r+n<=-1||i<=r+n||(o[t+e][r+n]=0<=e&&e<=6&&(0==n||6==n)||0<=n&&n<=6&&(0==e||6==e)||2<=e&&e<=4&&2<=n&&n<=4)},h=function(){for(var t=8;t<i-8;t+=1)null==o[t][6]&&(o[t][6]=t%2==0);for(var r=8;r<i-8;r+=1)null==o[6][r]&&(o[6][r]=r%2==0)},s=function(){for(var t=B.getPatternPosition(e),r=0;r<t.length;r+=1)for(var n=0;n<t.length;n+=1){var i=t[r],a=t[n];if(null==o[i][a])for(var u=-2;u<=2;u+=1)for(var f=-2;f<=2;f+=1)o[i+u][a+f]=-2==u||2==u||-2==f||2==f||0==u&&0==f}},v=function(t){for(var r=B.getBCHTypeNumber(e),n=0;n<18;n+=1){var a=!t&&1==(r>>n&1);o[Math.floor(n/3)][n%3+i-8-3]=a}for(n=0;n<18;n+=1){a=!t&&1==(r>>n&1);o[n%3+i-8-3][Math.floor(n/3)]=a}},d=function(t,r){for(var e=n<<3|r,a=B.getBCHTypeInfo(e),u=0;u<15;u+=1){var f=!t&&1==(a>>u&1);u<6?o[u][8]=f:u<8?o[u+1][8]=f:o[i-15+u][8]=f}for(u=0;u<15;u+=1){f=!t&&1==(a>>u&1);u<8?o[8][i-u-1]=f:u<9?o[8][15-u-1+1]=f:o[8][15-u-1]=f}o[i-8][8]=!t},w=function(t,r){for(var e=-1,n=i-1,a=7,u=0,f=B.getMaskFunction(r),c=i-1;c>0;c-=2)for(6==c&&(c-=1);;){for(var g=0;g<2;g+=1)if(null==o[n][c-g]){var l=!1;u<t.length&&(l=1==(t[u]>>>a&1)),f(n,c-g)&&(l=!l),o[n][c-g]=l,-1==(a-=1)&&(u+=1,a=7)}if((n+=e)<0||i<=n){n-=e,e=-e;break}}},p=function(t,r,e){for(var n=A.getRSBlocks(t,r),o=b(),i=0;i<e.length;i+=1){var a=e[i];o.put(a.getMode(),4),o.put(a.getLength(),B.getLengthInBits(a.getMode(),t)),a.write(o)}var u=0;for(i=0;i<n.length;i+=1)u+=n[i].dataCount;if(o.getLengthInBits()>8*u)throw"code length overflow. ("+o.getLengthInBits()+">"+8*u+")";for(o.getLengthInBits()+4<=8*u&&o.put(0,4);o.getLengthInBits()%8!=0;)o.putBit(!1);for(;!(o.getLengthInBits()>=8*u||(o.put(236,8),o.getLengthInBits()>=8*u));)o.put(17,8);return function(t,r){for(var e=0,n=0,o=0,i=new Array(r.length),a=new Array(r.length),u=0;u<r.length;u+=1){var f=r[u].dataCount,c=r[u].totalCount-f;n=Math.max(n,f),o=Math.max(o,c),i[u]=new Array(f);for(var g=0;g<i[u].length;g+=1)i[u][g]=255&t.getBuffer()[g+e];e+=f;var l=B.getErrorCorrectPolynomial(c),h=k(i[u],l.getLength()-1).mod(l);for(a[u]=new Array(l.getLength()-1),g=0;g<a[u].length;g+=1){var s=g+h.getLength()-a[u].length;a[u][g]=s>=0?h.getAt(s):0}}var v=0;for(g=0;g<r.length;g+=1)v+=r[g].totalCount;var d=new Array(v),w=0;for(g=0;g<n;g+=1)for(u=0;u<r.length;u+=1)g<i[u].length&&(d[w]=i[u][g],w+=1);for(g=0;g<o;g+=1)for(u=0;u<r.length;u+=1)g<a[u].length&&(d[w]=a[u][g],w+=1);return d}(o,n)};f.addData=function(t,r){var e=null;switch(r=r||"Byte"){case"Numeric":e=M(t);break;case"Alphanumeric":e=x(t);break;case"Byte":e=m(t);break;case"Kanji":e=L(t);break;default:throw"mode:"+r}u.push(e),a=null},f.isDark=function(t,r){if(t<0||i<=t||r<0||i<=r)throw t+","+r;return o[t][r]},f.getModuleCount=function(){return i},f.make=function(){if(e<1){for(var t=1;t<40;t++){for(var r=A.getRSBlocks(t,n),o=b(),i=0;i<u.length;i++){var a=u[i];o.put(a.getMode(),4),o.put(a.getLength(),B.getLengthInBits(a.getMode(),t)),a.write(o)}var g=0;for(i=0;i<r.length;i++)g+=r[i].dataCount;if(o.getLengthInBits()<=8*g)break}e=t}c(!1,function(){for(var t=0,r=0,e=0;e<8;e+=1){c(!0,e);var n=B.getLostPoint(f);(0==e||t>n)&&(t=n,r=e)}return r}())},f.createTableTag=function(t,r){t=t||2;var e="";e+='<table style="',e+=" border-width: 0px; border-style: none;",e+=" border-collapse: collapse;",e+=" padding: 0px; margin: "+(r=void 0===r?4*t:r)+"px;",e+='">',e+="<tbody>";for(var n=0;n<f.getModuleCount();n+=1){e+="<tr>";for(var o=0;o<f.getModuleCount();o+=1)e+='<td style="',e+=" border-width: 0px; border-style: none;",e+=" border-collapse: collapse;",e+=" padding: 0px; margin: 0px;",e+=" width: "+t+"px;",e+=" height: "+t+"px;",e+=" background-color: ",e+=f.isDark(n,o)?"#000000":"#ffffff",e+=";",e+='"/>';e+="</tr>"}return e+="</tbody>",e+="</table>"},f.createSvgTag=function(t,r,e,n){var o={};"object"==typeof arguments[0]&&(t=(o=arguments[0]).cellSize,r=o.margin,e=o.alt,n=o.title),t=t||2,r=void 0===r?4*t:r,(e="string"==typeof e?{text:e}:e||{}).text=e.text||null,e.id=e.text?e.id||"qrcode-description":null,(n="string"==typeof n?{text:n}:n||{}).text=n.text||null,n.id=n.text?n.id||"qrcode-title":null;var i,a,u,c,g=f.getModuleCount()*t+2*r,l="";for(c="l"+t+",0 0,"+t+" -"+t+",0 0,-"+t+"z ",l+='<svg version="1.1" xmlns="http://www.w3.org/2000/svg"',l+=o.scalable?"":' width="'+g+'px" height="'+g+'px"',l+=' viewBox="0 0 '+g+" "+g+'" ',l+=' preserveAspectRatio="xMinYMin meet"',l+=n.text||e.text?' role="img" aria-labelledby="'+y([n.id,e.id].join(" ").trim())+'"':"",l+=">",l+=n.text?'<title id="'+y(n.id)+'">'+y(n.text)+"</title>":"",l+=e.text?'<description id="'+y(e.id)+'">'+y(e.text)+"</description>":"",l+='<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>',l+='<path d="',a=0;a<f.getModuleCount();a+=1)for(u=a*t+r,i=0;i<f.getModuleCount();i+=1)f.isDark(a,i)&&(l+="M"+(i*t+r)+","+u+c);return l+='" stroke="transparent" fill="black"/>',l+="</svg>"},f.createDataURL=function(t,r){t=t||2,r=void 0===r?4*t:r;var e=f.getModuleCount()*t+2*r,n=r,o=e-r;return I(e,e,(function(r,e){if(n<=r&&r<o&&n<=e&&e<o){var i=Math.floor((r-n)/t),a=Math.floor((e-n)/t);return f.isDark(a,i)?0:1}return 1}))},f.createImgTag=function(t,r,e){t=t||2,r=void 0===r?4*t:r;var n=f.getModuleCount()*t+2*r,o="";return o+="<img",o+=' src="',o+=f.createDataURL(t,r),o+='"',o+=' width="',o+=n,o+='"',o+=' height="',o+=n,o+='"',e&&(o+=' alt="',o+=y(e),o+='"'),o+="/>"};var y=function(t){for(var r="",e=0;e<t.length;e+=1){var n=t.charAt(e);switch(n){case"<":r+="&lt;";break;case">":r+="&gt;";break;case"&":r+="&amp;";break;case'"':r+="&quot;";break;default:r+=n}}return r};return f.createASCII=function(t,r){if((t=t||1)<2)return function(t){t=void 0===t?2:t;var r,e,n,o,i,a=1*f.getModuleCount()+2*t,u=t,c=a-t,g={"██":"█","█ ":"▀"," █":"▄","  ":" "},l={"██":"▀","█ ":"▀"," █":" ","  ":" "},h="";for(r=0;r<a;r+=2){for(n=Math.floor((r-u)/1),o=Math.floor((r+1-u)/1),e=0;e<a;e+=1)i="█",u<=e&&e<c&&u<=r&&r<c&&f.isDark(n,Math.floor((e-u)/1))&&(i=" "),u<=e&&e<c&&u<=r+1&&r+1<c&&f.isDark(o,Math.floor((e-u)/1))?i+=" ":i+="█",h+=t<1&&r+1>=c?l[i]:g[i];h+="\n"}return a%2&&t>0?h.substring(0,h.length-a-1)+Array(a+1).join("▀"):h.substring(0,h.length-1)}(r);t-=1,r=void 0===r?2*t:r;var e,n,o,i,a=f.getModuleCount()*t+2*r,u=r,c=a-r,g=Array(t+1).join("██"),l=Array(t+1).join("  "),h="",s="";for(e=0;e<a;e+=1){for(o=Math.floor((e-u)/t),s="",n=0;n<a;n+=1)i=1,u<=n&&n<c&&u<=e&&e<c&&f.isDark(o,Math.floor((n-u)/t))&&(i=0),s+=i?g:l;for(o=0;o<t;o+=1)h+=s+"\n"}return h.substring(0,h.length-1)},f.renderTo2dContext=function(t,r){r=r||2;for(var e=f.getModuleCount(),n=0;n<e;n++)for(var o=0;o<e;o++)t.fillStyle=f.isDark(n,o)?"black":"white",t.fillRect(n*r,o*r,r,r)},f};t.stringToBytes=(t.stringToBytesFuncs={default:function(t){for(var r=[],e=0;e<t.length;e+=1){var n=t.charCodeAt(e);r.push(255&n)}return r}}).default,t.createStringToBytes=function(t,r){var e=function(){for(var e=S(t),n=function(){var t=e.read();if(-1==t)throw"eof";return t},o=0,i={};;){var a=e.read();if(-1==a)break;var u=n(),f=n()<<8|n();i[String.fromCharCode(a<<8|u)]=f,o+=1}if(o!=r)throw o+" != "+r;return i}(),n="?".charCodeAt(0);return function(t){for(var r=[],o=0;o<t.length;o+=1){var i=t.charCodeAt(o);if(i<128)r.push(i);else{var a=e[t.charAt(o)];"number"==typeof a?(255&a)==a?r.push(a):(r.push(a>>>8),r.push(255&a)):r.push(n)}}return r}};var r,e,n,o,i,a=1,u=2,f=4,c=8,g={L:1,M:0,Q:3,H:2},l=0,h=1,s=2,v=3,d=4,w=5,p=6,y=7,B=(r=[[],[6,18],[6,22],[6,26],[6,30],[6,34],[6,22,38],[6,24,42],[6,26,46],[6,28,50],[6,30,54],[6,32,58],[6,34,62],[6,26,46,66],[6,26,48,70],[6,26,50,74],[6,30,54,78],[6,30,56,82],[6,30,58,86],[6,34,62,90],[6,28,50,72,94],[6,26,50,74,98],[6,30,54,78,102],[6,28,54,80,106],[6,32,58,84,110],[6,30,58,86,114],[6,34,62,90,118],[6,26,50,74,98,122],[6,30,54,78,102,126],[6,26,52,78,104,130],[6,30,56,82,108,134],[6,34,60,86,112,138],[6,30,58,86,114,142],[6,34,62,90,118,146],[6,30,54,78,102,126,150],[6,24,50,76,102,128,154],[6,28,54,80,106,132,158],[6,32,58,84,110,136,162],[6,26,54,82,110,138,166],[6,30,58,86,114,142,170]],e=1335,n=7973,i=function(t){for(var r=0;0!=t;)r+=1,t>>>=1;return r},(o={}).getBCHTypeInfo=function(t){for(var r=t<<10;i(r)-i(e)>=0;)r^=e<<i(r)-i(e);return 21522^(t<<10|r)},o.getBCHTypeNumber=function(t){for(var r=t<<12;i(r)-i(n)>=0;)r^=n<<i(r)-i(n);return t<<12|r},o.getPatternPosition=function(t){return r[t-1]},o.getMaskFunction=function(t){switch(t){case l:return function(t,r){return(t+r)%2==0};case h:return function(t,r){return t%2==0};case s:return function(t,r){return r%3==0};case v:return function(t,r){return(t+r)%3==0};case d:return function(t,r){return(Math.floor(t/2)+Math.floor(r/3))%2==0};case w:return function(t,r){return t*r%2+t*r%3==0};case p:return function(t,r){return(t*r%2+t*r%3)%2==0};case y:return function(t,r){return(t*r%3+(t+r)%2)%2==0};default:throw"bad maskPattern:"+t}},o.getErrorCorrectPolynomial=function(t){for(var r=k([1],0),e=0;e<t;e+=1)r=r.multiply(k([1,C.gexp(e)],0));return r},o.getLengthInBits=function(t,r){if(1<=r&&r<10)switch(t){case a:return 10;case u:return 9;case f:case c:return 8;default:throw"mode:"+t}else if(r<27)switch(t){case a:return 12;case u:return 11;case f:return 16;case c:return 10;default:throw"mode:"+t}else{if(!(r<41))throw"type:"+r;switch(t){case a:return 14;case u:return 13;case f:return 16;case c:return 12;default:throw"mode:"+t}}},o.getLostPoint=function(t){for(var r=t.getModuleCount(),e=0,n=0;n<r;n+=1)for(var o=0;o<r;o+=1){for(var i=0,a=t.isDark(n,o),u=-1;u<=1;u+=1)if(!(n+u<0||r<=n+u))for(var f=-1;f<=1;f+=1)o+f<0||r<=o+f||0==u&&0==f||a==t.isDark(n+u,o+f)&&(i+=1);i>5&&(e+=3+i-5)}for(n=0;n<r-1;n+=1)for(o=0;o<r-1;o+=1){var c=0;t.isDark(n,o)&&(c+=1),t.isDark(n+1,o)&&(c+=1),t.isDark(n,o+1)&&(c+=1),t.isDark(n+1,o+1)&&(c+=1),0!=c&&4!=c||(e+=3)}for(n=0;n<r;n+=1)for(o=0;o<r-6;o+=1)t.isDark(n,o)&&!t.isDark(n,o+1)&&t.isDark(n,o+2)&&t.isDark(n,o+3)&&t.isDark(n,o+4)&&!t.isDark(n,o+5)&&t.isDark(n,o+6)&&(e+=40);for(o=0;o<r;o+=1)for(n=0;n<r-6;n+=1)t.isDark(n,o)&&!t.isDark(n+1,o)&&t.isDark(n+2,o)&&t.isDark(n+3,o)&&t.isDark(n+4,o)&&!t.isDark(n+5,o)&&t.isDark(n+6,o)&&(e+=40);var g=0;for(o=0;o<r;o+=1)for(n=0;n<r;n+=1)t.isDark(n,o)&&(g+=1);return e+=Math.abs(100*g/r/r-50)/5*10},o),C=function(){for(var t=new Array(256),r=new Array(256),e=0;e<8;e+=1)t[e]=1<<e;for(e=8;e<256;e+=1)t[e]=t[e-4]^t[e-5]^t[e-6]^t[e-8];for(e=0;e<255;e+=1)r[t[e]]=e;var n={glog:function(t){if(t<1)throw"glog("+t+")";return r[t]},gexp:function(r){for(;r<0;)r+=255;for(;r>=256;)r-=255;return t[r]}};return n}();function k(t,r){if(void 0===t.length)throw t.length+"/"+r;var e=function(){for(var e=0;e<t.length&&0==t[e];)e+=1;for(var n=new Array(t.length-e+r),o=0;o<t.length-e;o+=1)n[o]=t[o+e];return n}(),n={getAt:function(t){return e[t]},getLength:function(){return e.length},multiply:function(t){for(var r=new Array(n.getLength()+t.getLength()-1),e=0;e<n.getLength();e+=1)for(var o=0;o<t.getLength();o+=1)r[e+o]^=C.gexp(C.glog(n.getAt(e))+C.glog(t.getAt(o)));return k(r,0)},mod:function(t){if(n.getLength()-t.getLength()<0)return n;for(var r=C.glog(n.getAt(0))-C.glog(t.getAt(0)),e=new Array(n.getLength()),o=0;o<n.getLength();o+=1)e[o]=n.getAt(o);for(o=0;o<t.getLength();o+=1)e[o]^=C.gexp(C.glog(t.getAt(o))+r);return k(e,0).mod(t)}};return n}var A=function(){var t=[[1,26,19],[1,26,16],[1,26,13],[1,26,9],[1,44,34],[1,44,28],[1,44,22],[1,44,16],[1,70,55],[1,70,44],[2,35,17],[2,35,13],[1,100,80],[2,50,32],[2,50,24],[4,25,9],[1,134,108],[2,67,43],[2,33,15,2,34,16],[2,33,11,2,34,12],[2,86,68],[4,43,27],[4,43,19],[4,43,15],[2,98,78],[4,49,31],[2,32,14,4,33,15],[4,39,13,1,40,14],[2,121,97],[2,60,38,2,61,39],[4,40,18,2,41,19],[4,40,14,2,41,15],[2,146,116],[3,58,36,2,59,37],[4,36,16,4,37,17],[4,36,12,4,37,13],[2,86,68,2,87,69],[4,69,43,1,70,44],[6,43,19,2,44,20],[6,43,15,2,44,16],[4,101,81],[1,80,50,4,81,51],[4,50,22,4,51,23],[3,36,12,8,37,13],[2,116,92,2,117,93],[6,58,36,2,59,37],[4,46,20,6,47,21],[7,42,14,4,43,15],[4,133,107],[8,59,37,1,60,38],[8,44,20,4,45,21],[12,33,11,4,34,12],[3,145,115,1,146,116],[4,64,40,5,65,41],[11,36,16,5,37,17],[11,36,12,5,37,13],[5,109,87,1,110,88],[5,65,41,5,66,42],[5,54,24,7,55,25],[11,36,12,7,37,13],[5,122,98,1,123,99],[7,73,45,3,74,46],[15,43,19,2,44,20],[3,45,15,13,46,16],[1,135,107,5,136,108],[10,74,46,1,75,47],[1,50,22,15,51,23],[2,42,14,17,43,15],[5,150,120,1,151,121],[9,69,43,4,70,44],[17,50,22,1,51,23],[2,42,14,19,43,15],[3,141,113,4,142,114],[3,70,44,11,71,45],[17,47,21,4,48,22],[9,39,13,16,40,14],[3,135,107,5,136,108],[3,67,41,13,68,42],[15,54,24,5,55,25],[15,43,15,10,44,16],[4,144,116,4,145,117],[17,68,42],[17,50,22,6,51,23],[19,46,16,6,47,17],[2,139,111,7,140,112],[17,74,46],[7,54,24,16,55,25],[34,37,13],[4,151,121,5,152,122],[4,75,47,14,76,48],[11,54,24,14,55,25],[16,45,15,14,46,16],[6,147,117,4,148,118],[6,73,45,14,74,46],[11,54,24,16,55,25],[30,46,16,2,47,17],[8,132,106,4,133,107],[8,75,47,13,76,48],[7,54,24,22,55,25],[22,45,15,13,46,16],[10,142,114,2,143,115],[19,74,46,4,75,47],[28,50,22,6,51,23],[33,46,16,4,47,17],[8,152,122,4,153,123],[22,73,45,3,74,46],[8,53,23,26,54,24],[12,45,15,28,46,16],[3,147,117,10,148,118],[3,73,45,23,74,46],[4,54,24,31,55,25],[11,45,15,31,46,16],[7,146,116,7,147,117],[21,73,45,7,74,46],[1,53,23,37,54,24],[19,45,15,26,46,16],[5,145,115,10,146,116],[19,75,47,10,76,48],[15,54,24,25,55,25],[23,45,15,25,46,16],[13,145,115,3,146,116],[2,74,46,29,75,47],[42,54,24,1,55,25],[23,45,15,28,46,16],[17,145,115],[10,74,46,23,75,47],[10,54,24,35,55,25],[19,45,15,35,46,16],[17,145,115,1,146,116],[14,74,46,21,75,47],[29,54,24,19,55,25],[11,45,15,46,46,16],[13,145,115,6,146,116],[14,74,46,23,75,47],[44,54,24,7,55,25],[59,46,16,1,47,17],[12,151,121,7,152,122],[12,75,47,26,76,48],[39,54,24,14,55,25],[22,45,15,41,46,16],[6,151,121,14,152,122],[6,75,47,34,76,48],[46,54,24,10,55,25],[2,45,15,64,46,16],[17,152,122,4,153,123],[29,74,46,14,75,47],[49,54,24,10,55,25],[24,45,15,46,46,16],[4,152,122,18,153,123],[13,74,46,32,75,47],[48,54,24,14,55,25],[42,45,15,32,46,16],[20,147,117,4,148,118],[40,75,47,7,76,48],[43,54,24,22,55,25],[10,45,15,67,46,16],[19,148,118,6,149,119],[18,75,47,31,76,48],[34,54,24,34,55,25],[20,45,15,61,46,16]],r=function(t,r){var e={};return e.totalCount=t,e.dataCount=r,e},e={};return e.getRSBlocks=function(e,n){var o=function(r,e){switch(e){case g.L:return t[4*(r-1)+0];case g.M:return t[4*(r-1)+1];case g.Q:return t[4*(r-1)+2];case g.H:return t[4*(r-1)+3];default:return}}(e,n);if(void 0===o)throw"bad rs block @ typeNumber:"+e+"/errorCorrectionLevel:"+n;for(var i=o.length/3,a=[],u=0;u<i;u+=1)for(var f=o[3*u+0],c=o[3*u+1],l=o[3*u+2],h=0;h<f;h+=1)a.push(r(c,l));return a},e}(),b=function(){var t=[],r=0,e={getBuffer:function(){return t},getAt:function(r){var e=Math.floor(r/8);return 1==(t[e]>>>7-r%8&1)},put:function(t,r){for(var n=0;n<r;n+=1)e.putBit(1==(t>>>r-n-1&1))},getLengthInBits:function(){return r},putBit:function(e){var n=Math.floor(r/8);t.length<=n&&t.push(0),e&&(t[n]|=128>>>r%8),r+=1}};return e},M=function(t){var r=a,e=t,n={getMode:function(){return r},getLength:function(t){return e.length},write:function(t){for(var r=e,n=0;n+2<r.length;)t.put(o(r.substring(n,n+3)),10),n+=3;n<r.length&&(r.length-n==1?t.put(o(r.substring(n,n+1)),4):r.length-n==2&&t.put(o(r.substring(n,n+2)),7))}},o=function(t){for(var r=0,e=0;e<t.length;e+=1)r=10*r+i(t.charAt(e));return r},i=function(t){if("0"<=t&&t<="9")return t.charCodeAt(0)-"0".charCodeAt(0);throw"illegal char :"+t};return n},x=function(t){var r=u,e=t,n={getMode:function(){return r},getLength:function(t){return e.length},write:function(t){for(var r=e,n=0;n+1<r.length;)t.put(45*o(r.charAt(n))+o(r.charAt(n+1)),11),n+=2;n<r.length&&t.put(o(r.charAt(n)),6)}},o=function(t){if("0"<=t&&t<="9")return t.charCodeAt(0)-"0".charCodeAt(0);if("A"<=t&&t<="Z")return t.charCodeAt(0)-"A".charCodeAt(0)+10;switch(t){case" ":return 36;case"$":return 37;case"%":return 38;case"*":return 39;case"+":return 40;case"-":return 41;case".":return 42;case"/":return 43;case":":return 44;default:throw"illegal char :"+t}};return n},m=function(r){var e=f,n=t.stringToBytes(r),o={getMode:function(){return e},getLength:function(t){return n.length},write:function(t){for(var r=0;r<n.length;r+=1)t.put(n[r],8)}};return o},L=function(r){var e=c,n=t.stringToBytesFuncs.SJIS;if(!n)throw"sjis not supported.";!function(){var t=n("友");if(2!=t.length||38726!=(t[0]<<8|t[1]))throw"sjis not supported."}();var o=n(r),i={getMode:function(){return e},getLength:function(t){return~~(o.length/2)},write:function(t){for(var r=o,e=0;e+1<r.length;){var n=(255&r[e])<<8|255&r[e+1];if(33088<=n&&n<=40956)n-=33088;else{if(!(57408<=n&&n<=60351))throw"illegal char at "+(e+1)+"/"+n;n-=49472}n=192*(n>>>8&255)+(255&n),t.put(n,13),e+=2}if(e<r.length)throw"illegal char at "+(e+1)}};return i},D=function(){var t=[],r={writeByte:function(r){t.push(255&r)},writeShort:function(t){r.writeByte(t),r.writeByte(t>>>8)},writeBytes:function(t,e,n){e=e||0,n=n||t.length;for(var o=0;o<n;o+=1)r.writeByte(t[o+e])},writeString:function(t){for(var e=0;e<t.length;e+=1)r.writeByte(t.charCodeAt(e))},toByteArray:function(){return t},toString:function(){var r="";r+="[";for(var e=0;e<t.length;e+=1)e>0&&(r+=","),r+=t[e];return r+="]"}};return r},S=function(t){var r=t,e=0,n=0,o=0,i={read:function(){for(;o<8;){if(e>=r.length){if(0==o)return-1;throw"unexpected end of file./"+o}var t=r.charAt(e);if(e+=1,"="==t)return o=0,-1;t.match(/^\s$/)||(n=n<<6|a(t.charCodeAt(0)),o+=6)}var i=n>>>o-8&255;return o-=8,i}},a=function(t){if(65<=t&&t<=90)return t-65;if(97<=t&&t<=122)return t-97+26;if(48<=t&&t<=57)return t-48+52;if(43==t)return 62;if(47==t)return 63;throw"c:"+t};return i},I=function(t,r,e){for(var n=function(t,r){var e=t,n=r,o=new Array(t*r),i={setPixel:function(t,r,n){o[r*e+t]=n},write:function(t){t.writeString("GIF87a"),t.writeShort(e),t.writeShort(n),t.writeByte(128),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(0),t.writeByte(255),t.writeByte(255),t.writeByte(255),t.writeString(","),t.writeShort(0),t.writeShort(0),t.writeShort(e),t.writeShort(n),t.writeByte(0);var r=a(2);t.writeByte(2);for(var o=0;r.length-o>255;)t.writeByte(255),t.writeBytes(r,o,255),o+=255;t.writeByte(r.length-o),t.writeBytes(r,o,r.length-o),t.writeByte(0),t.writeString(";")}},a=function(t){for(var r=1<<t,e=1+(1<<t),n=t+1,i=u(),a=0;a<r;a+=1)i.add(String.fromCharCode(a));i.add(String.fromCharCode(r)),i.add(String.fromCharCode(e));var f,c,g,l=D(),h=(f=l,c=0,g=0,{write:function(t,r){if(t>>>r!=0)throw"length over";for(;c+r>=8;)f.writeByte(255&(t<<c|g)),r-=8-c,t>>>=8-c,g=0,c=0;g|=t<<c,c+=r},flush:function(){c>0&&f.writeByte(g)}});h.write(r,n);var s=0,v=String.fromCharCode(o[s]);for(s+=1;s<o.length;){var d=String.fromCharCode(o[s]);s+=1,i.contains(v+d)?v+=d:(h.write(i.indexOf(v),n),i.size()<4095&&(i.size()==1<<n&&(n+=1),i.add(v+d)),v=d)}return h.write(i.indexOf(v),n),h.write(e,n),h.flush(),l.toByteArray()},u=function(){var t={},r=0,e={add:function(n){if(e.contains(n))throw"dup key:"+n;t[n]=r,r+=1},size:function(){return r},indexOf:function(r){return t[r]},contains:function(r){return void 0!==t[r]}};return e};return i}(t,r),o=0;o<r;o+=1)for(var i=0;i<t;i+=1)n.setPixel(i,o,e(i,o));var a=D();n.write(a);for(var u=function(){var t=0,r=0,e=0,n="",o={},i=function(t){n+=String.fromCharCode(a(63&t))},a=function(t){if(t<0);else{if(t<26)return 65+t;if(t<52)return t-26+97;if(t<62)return t-52+48;if(62==t)return 43;if(63==t)return 47}throw"n:"+t};return o.writeByte=function(n){for(t=t<<8|255&n,r+=8,e+=1;r>=6;)i(t>>>r-6),r-=6},o.flush=function(){if(r>0&&(i(t<<6-r),t=0,r=0),e%3!=0)for(var o=3-e%3,a=0;a<o;a+=1)n+="="},o.toString=function(){return n},o}(),f=a.toByteArray(),c=0;c<f.length;c+=1)u.writeByte(f[c]);return u.flush(),"data:image/gif;base64,"+u};return t}();qrcode.stringToBytesFuncs["UTF-8"]=function(t){return function(t){for(var r=[],e=0;e<t.length;e++){var n=t.charCodeAt(e);n<128?r.push(n):n<2048?r.push(192|n>>6,128|63&n):n<55296||n>=57344?r.push(224|n>>12,128|n>>6&63,128|63&n):(e++,n=65536+((1023&n)<<10|1023&t.charCodeAt(e)),r.push(240|n>>18,128|n>>12&63,128|n>>6&63,128|63&n))}return r}(t)},function(t){"function"==typeof define&&define.amd?define([],t):"object"==typeof exports&&(module.exports=t())}((function(){return qrcode}));
+//# sourceMappingURL=/sm/26b4b0d0b1e283d6b3ec9857ac597d7a60c76ac17be1ef4c965f03086de426bb.map
+</script>
+    <style>
+      :root{
+        --bg:#f4f6f4; --surface:#ffffff; --surface2:#eef2ee; --ink:#17211a; --muted:#5c6a60;
+        --line:#d8dfd9; --green:#0e6b38; --green-dark:#0a542c; --green-soft:#e2f1e7;
+        --amber:#9a6206; --amber-soft:#fdf0d5; --red:#b3261e; --red-soft:#fdecea;
+        --mono:ui-monospace,"SF Mono","Cascadia Mono",Menlo,Consolas,monospace;
+        --sans:"Barlow",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --bg:#101511; --surface:#1a211c; --surface2:#222b24; --ink:#eef3ef; --muted:#a7b5ab;
+          --line:#334036; --green:#3cb96e; --green-dark:#3cb96e; --green-soft:#1d3325;
+          --amber:#e8b34b; --amber-soft:#3a2f14; --red:#ff8a80; --red-soft:#3d1d1a;
+        }
+      }
+      *{box-sizing:border-box}
+      html,body{margin:0;padding:0}
+      body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.45}
+      button,[role="button"],select,input,textarea{font-family:inherit}
+      button,select,input[type="number"]{min-height:44px}
+      textarea{min-height:44px}
+      .wrap{max-width:1180px;margin:0 auto;padding:20px 16px 56px}
+
+      header.top{margin:6px 0 18px}
+      header.top h1{font-size:30px;line-height:1.1;margin:0 0 6px;font-weight:800;letter-spacing:-.02em}
+      header.top p{margin:0;color:var(--muted);max-width:62ch}
+      header.top p strong{color:var(--ink)}
+      .spec-strip{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+      .spec{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:14px}
+      .spec b{font-family:var(--mono);font-weight:700}
+
+      /* Tabs */
+      .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 16px}
+      .tab{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;
+        padding:12px 18px;font-size:16px;font-weight:700;cursor:pointer;min-height:48px}
+      .tab[aria-selected="true"]{background:var(--green);border-color:var(--green);color:#fff}
+      @media (prefers-color-scheme: dark){ .tab[aria-selected="true"]{color:#0c140e} }
+
+      .layout{display:grid;grid-template-columns:1fr 400px;gap:20px;align-items:start}
+      @media (max-width:900px){ .layout{grid-template-columns:1fr} }
+
+      .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
+      .card h2{font-size:19px;margin:0 0 4px;font-weight:800}
+      .card .hint{color:var(--muted);font-size:14.5px;margin:0 0 16px}
+      label.f{display:block;font-weight:700;font-size:14.5px;margin:16px 0 6px}
+      label.f:first-of-type{margin-top:0}
+      input[type="text"],input[type="number"],textarea,select{
+        width:100%;border:1.5px solid var(--line);border-radius:8px;background:var(--surface);
+        color:var(--ink);padding:11px 12px;font-size:16px}
+      textarea{resize:vertical;line-height:1.5}
+      .mono{font-family:var(--mono)}
+      input:focus,textarea:focus,select:focus{outline:2px solid var(--green);outline-offset:1px;border-color:var(--green)}
+      .row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+      @media (max-width:520px){ .row{grid-template-columns:1fr 1fr} }
+      .msg{font-size:14px;margin-top:8px;min-height:20px}
+      .msg.err{color:var(--red)} .msg.ok{color:var(--green)}
+
+      .btn{border:0;border-radius:9px;padding:12px 18px;font-size:16px;font-weight:700;cursor:pointer;min-height:48px}
+      .btn-primary{background:var(--green);color:#fff;width:100%;margin-top:16px}
+      @media (prefers-color-scheme: dark){ .btn-primary{color:#0c140e} }
+      .btn-primary:hover{background:var(--green-dark)}
+      .btn-ghost{background:var(--surface2);color:var(--ink);border:1px solid var(--line)}
+      .btn-small{padding:8px 12px;font-size:14px;min-height:40px;border-radius:7px}
+
+      .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+      .chip{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;
+        padding:9px 14px;font-size:14.5px;font-weight:600;cursor:pointer;min-height:40px}
+      .chip[aria-pressed="true"]{background:var(--amber-soft);border-color:var(--amber);color:var(--ink)}
+
+      /* Label preview (screen = enlarged) */
+      .preview-zone{position:sticky;top:16px}
+      @media (max-width:900px){ .preview-zone{position:static} }
+      .stage{display:flex;flex-direction:column;align-items:center;padding:10px 0 4px}
+      .ruler{font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:8px;letter-spacing:.04em}
+      .label-box{
+        width:264px;height:264px;background:#fff;color:#000;border:1.5px solid #9aa79d;border-radius:14px;
+        display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+        padding:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.08);flex:none}
+      .label-box .qr{line-height:0}
+      .label-box .qr svg{display:block}
+      .label-box .big-code{font-family:var(--mono);font-weight:800;letter-spacing:.01em}
+      /* Radio preview: exact ZPL geometry scaled to the 264px box (padding off) */
+      .label-box.radio-mode{padding:0}
+      .label-box .radio-face-s{position:relative;width:264px;height:264px;flex:none}
+      .label-box .radio-face-s .qr{position:absolute;top:16px;left:0;width:264px;display:flex;justify-content:center;line-height:0}
+      .label-box .radio-face-s .big-code{position:absolute;top:198px;left:0;width:264px;text-align:center;line-height:1;font-weight:800}
+      .label-box .note-text{font-weight:700;line-height:1.25;white-space:pre-line;word-break:break-word}
+      .stage .cap{font-size:13.5px;color:var(--muted);margin-top:10px;text-align:center}
+      .preview-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+      .preview-actions .btn{width:100%}
+
+      /* Queue */
+      .queue-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+      .queue-head h2{margin:0}
+      .queue-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+      .queue-actions .btn{flex:1 1 150px;white-space:nowrap}
+      .btn:disabled{opacity:.55;cursor:wait}
+      .zebra-config{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+      .zebra-config label.f{margin-top:0}
+      .zebra-status{border-radius:8px;padding:10px 12px;margin-top:10px;font-size:14.5px;font-weight:600;display:none}
+      .zebra-status.show{display:block}
+      .zebra-status.ok{background:var(--green-soft);color:var(--green-dark);border:1px solid var(--green)}
+      @media (prefers-color-scheme: dark){ .zebra-status.ok{color:var(--green)} }
+      .zebra-status.err{background:var(--red-soft);color:var(--red);border:1px solid var(--red)}
+      .zebra-status.sending{background:var(--surface2);color:var(--ink);border:1px solid var(--line)}
+      .q-list{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+      .q-item{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:10px;
+        padding:8px 10px;background:var(--surface);cursor:pointer;text-align:left;width:100%;color:var(--ink)}
+      .q-item[aria-current="true"]{border-color:var(--green);background:var(--green-soft)}
+      .q-thumb{width:52px;height:52px;background:#fff;border:1px solid var(--line);border-radius:6px;flex:none;
+        display:flex;align-items:center;justify-content:center;overflow:hidden;color:#000}
+      .q-thumb .qr svg{display:block}
+      .q-thumb .mini-note{font-size:8.5px;font-weight:700;line-height:1.2;text-align:center;padding:3px;white-space:pre-line}
+      .q-meta{flex:1;min-width:0}
+      .q-meta .t{font-weight:700;font-size:15px}
+      .q-meta .s{font-family:var(--mono);font-size:13px;color:var(--muted);word-break:break-all}
+      .q-badge{font-size:11.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;
+        background:var(--surface2);border:1px solid var(--line);border-radius:5px;padding:3px 7px;flex:none}
+      .q-del{flex:none;background:none;border:0;color:var(--red);font-size:20px;line-height:1;cursor:pointer;
+        width:40px;height:40px;border-radius:8px}
+      .empty{border:1.5px dashed var(--line);border-radius:10px;padding:22px;text-align:center;color:var(--muted);margin-top:16px}
+
+      .help{margin-top:20px}
+      .help h2{font-size:19px;margin:0 0 8px}
+      .help ol{margin:0;padding-left:22px}
+      .help li{margin:6px 0}
+      .help code{font-family:var(--mono);font-size:.92em;background:var(--surface2);padding:1px 5px;border-radius:4px}
+      .warn{background:var(--amber-soft);border:1px solid var(--amber);border-radius:10px;padding:12px 14px;font-size:14.5px;margin-top:14px}
+
+      .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(80px);background:var(--ink);color:var(--bg);
+        padding:12px 20px;border-radius:9px;font-weight:600;font-size:15px;opacity:0;transition:all .25s;z-index:50;max-width:92vw;text-align:center}
+      .toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+      @media (prefers-reduced-motion: reduce){ .toast{transition:none} }
+
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <h1>Etiquetas para la Zebra ZT231</h1>
+        <p>Tres tipos de etiqueta para tu inventario de Terraflux: <strong>IMEI de celulares</strong> con QR,
+        <strong>códigos de radios</strong> (R001, R002…) con QR, y <strong>notitas de daño</strong> para pegar en equipos dañados.
+        Salen <strong>de 4 en 4 por fila</strong>, como en tu rollo: cada etiqueta mide <strong>25 × 25 mm</strong> y cada fila mide
+        <strong>100 × 25 mm</strong> (el ancho del rollo), con el QR y el texto centrados dentro de su etiqueta, sin partirse entre columnas.</p>
+        <div class="spec-strip" aria-label="Datos del rollo">
+          <span class="spec">Etiqueta: <b>25 × 25 mm</b></span>
+          <span class="spec">Rollo: <b>4 por fila</b></span>
+          <span class="spec">Impresión: <b>solo vía Flask · en segundo plano, sin diálogo</b></span>
+          <span class="spec">Por radio: <b>4 iguales en una fila</b> con QR</span>
+          <span class="spec">También exporta: <b>ZPL</b></span>
+          <span class="spec">Zebra en red: <b>192.168.2.81 : 9100</b></span>
+        </div>
+      </header>
+
+      <div class="tabs" role="tablist" aria-label="Tipo de etiqueta">
+        <button class="tab" role="tab" id="tab-imei" aria-selected="true" data-mode="imei">📱 IMEI — Celulares</button>
+        <button class="tab" role="tab" id="tab-radio" aria-selected="false" data-mode="radio">📻 Radios — R001…</button>
+        <button class="tab" role="tab" id="tab-nota" aria-selected="false" data-mode="nota">⚠️ Notitas — Dañado</button>
+      </div>
+
+      <div class="layout">
+        <div>
+          <!-- IMEI -->
+          <section class="card" id="panel-imei" role="tabpanel" aria-labelledby="tab-imei">
+            <h2>Etiqueta de IMEI</h2>
+            <p class="hint">QR con el IMEI y el número impreso abajo, igual que las que ya pegas en los celulares. Puedes pegar varios, uno por renglón, y se agregan todos a la cola.</p>
+            <label class="f" for="imei-input">IMEI (uno por renglón)</label>
+            <textarea id="imei-input" class="mono" rows="4" inputmode="numeric" placeholder="868112065542585&#10;863957068069274"></textarea>
+            <div class="msg" id="imei-msg" aria-live="polite"></div>
+            <label class="f" for="imei-copies">Copias de cada una</label>
+            <input type="number" id="imei-copies" value="1" min="1" max="20" style="max-width:120px" />
+            <button class="btn btn-primary" id="imei-add">Agregar a la cola de impresión</button>
+          </section>
+
+          <!-- RADIOS -->
+          <section class="card" id="panel-radio" role="tabpanel" aria-labelledby="tab-radio" hidden>
+            <h2>Etiquetas de radios</h2>
+            <p class="hint">Genera la serie completa de códigos con su QR, como los R059, R077 y R105 que ya traen pegados los radios. Tú di desde cuál y cuántos. <strong>Cada radio lleva 4 etiquetas iguales</strong> con su QR — batería, atrás, frente y una más — por eso las copias vienen en 4: salen <strong>juntas en una sola fila del rollo</strong> (ej. R012 · R012 · R012 · R012) para que no se te mezclen con las del siguiente radio.</p>
+            <div class="row">
+              <div>
+                <label class="f" for="radio-prefix">Prefijo</label>
+                <input type="text" id="radio-prefix" value="R" maxlength="4" class="mono" />
+              </div>
+              <div>
+                <label class="f" for="radio-start">Desde el número</label>
+                <input type="number" id="radio-start" value="12" min="0" max="9999" class="mono" />
+              </div>
+              <div>
+                <label class="f" for="radio-count">Cuántos</label>
+                <input type="number" id="radio-count" value="10" min="1" max="200" class="mono" />
+              </div>
+            </div>
+            <div class="msg" id="radio-msg" aria-live="polite"></div>
+            <label class="f" for="radio-copies">Copias de cada código (4 iguales por radio)</label>
+            <input type="number" id="radio-copies" value="4" min="1" max="20" style="max-width:120px" />
+            <button class="btn btn-primary" id="radio-add">Agregar serie a la cola</button>
+            <button class="btn btn-ghost" id="radio-test" type="button" style="width:100%;margin-top:10px">🧪 Prueba: agregar solo 4 × el primer código</button>
+            <p class="hint" style="margin:10px 0 0">Para tu primera prueba en la Zebra: agrega 4 × el primer código (ej. R012), imprímelas y revisa que salga <strong>una sola fila con las 4 etiquetas lado a lado</strong>, cada QR completo dentro de su etiqueta, antes de mandar la serie entera.</p>
+          </section>
+
+          <!-- NOTAS -->
+          <section class="card" id="panel-nota" role="tabpanel" aria-labelledby="tab-nota" hidden>
+            <h2>Notita de daño / aviso</h2>
+            <p class="hint">Texto corto para pegar en el equipo. Elige una frase rápida o escribe la tuya; el texto se acomoda solo para caber completo en los 25 × 25 mm.</p>
+            <label class="f">Frases rápidas</label>
+            <div class="chips" id="note-chips">
+              <button class="chip" data-note="Pantalla dañada&#10;No se pudo sacar IMEI">Pantalla dañada · sin IMEI</button>
+              <button class="chip" data-note="No se pudo&#10;sacar IMEI">No se pudo sacar IMEI</button>
+              <button class="chip" data-note="Equipo&#10;dañado">Equipo dañado</button>
+              <button class="chip" data-note="Pantalla&#10;dañada">Pantalla dañada</button>
+              <button class="chip" data-note="No enciende">No enciende</button>
+              <button class="chip" data-note="Batería&#10;dañada">Batería dañada</button>
+              <button class="chip" data-note="Bloqueado&#10;sin contraseña">Bloqueado · sin contraseña</button>
+            </div>
+            <label class="f" for="note-input">Texto de la notita</label>
+            <textarea id="note-input" rows="3" placeholder="Escribe el texto…">Pantalla dañada
+No se pudo sacar IMEI</textarea>
+            <label class="f" for="note-copies">Copias</label>
+            <input type="number" id="note-copies" value="1" min="1" max="50" style="max-width:120px" />
+            <button class="btn btn-primary" id="note-add">Agregar a la cola de impresión</button>
+          </section>
+
+          <!-- QUEUE -->
+          <section class="card" style="margin-top:20px" aria-label="Cola de impresión">
+            <div class="queue-head">
+              <h2>Cola de impresión</h2>
+              <span class="q-badge" id="queue-count">0 etiquetas</span>
+            </div>
+            <div id="queue-empty" class="empty">La cola está vacía.<br />Agrega IMEIs, una serie de radios o una notita y aquí aparecen en orden, listas para imprimir.</div>
+            <ul class="q-list" id="queue-list"></ul>
+            <div class="queue-actions">
+              <button class="btn btn-primary" id="send-zebra" style="margin-top:0" type="button">🖨 Imprimir toda la cola</button>
+              <button class="btn btn-ghost" id="zpl-all">⬇ ZPL de la cola</button>
+              <button class="btn btn-ghost" id="queue-clear">Vaciar</button>
+            </div>
+            <p class="hint" style="margin:6px 0 0">Al darle Imprimir, la web le manda el ZPL al <strong>servidor Flask de la desktop en segundo plano</strong> — igual que tu página de Reimpresión — y la Zebra imprime sola. <strong>No se abre el diálogo de impresoras</strong> ni ninguna ventana: el resultado (por red o por USB, o qué falló) aparece aquí mismo, en el recuadro de estado.</p>
+            <div class="zebra-config">
+              <label class="f" for="zebra-server">Dirección del servidor Zebra (desktop)</label>
+              <input type="text" id="zebra-server" class="mono" value="http://192.168.6.5:5000" inputmode="url" autocomplete="off" spellcheck="false" placeholder="http://192.168.6.5:5000" />
+              <button class="btn btn-ghost btn-small" id="test-flask" type="button" style="margin-top:10px">Probar conexión con el servidor</button>
+              <p class="hint" style="margin:6px 0 0">«Imprimir» manda el ZPL de toda la cola directo a ese servidor (<code>POST /imprimir_zpl</code>, en segundo plano), sin descargar archivos y sin abrir el diálogo de Chrome. Si cambia la IP de la desktop, edítala aquí. El servidor debe estar corriendo y tu celular o laptop en la misma red WiFi. «Probar conexión» solo le pregunta al servidor (<code>GET /salud</code>), sin imprimir nada.</p>
+              <div class="zebra-status" id="zebra-status" role="status" aria-live="polite"></div>
+            </div>
+          </section>
+
+          <!-- HELP -->
+          <section class="card help">
+            <h2>Para imprimir: solo por el servidor Flask</h2>
+            <ol>
+              <li>En la <strong>desktop</strong> deja corriendo el servidor Flask de la Zebra (<code>app_zebra.py</code>, con su ventana abierta). Es el único que le habla a la impresora.</li>
+              <li>Tu celular o laptop debe estar en el <strong>mismo WiFi</strong> que la desktop, y la dirección de la cola debe ser la de la desktop: <code>http://192.168.6.5:5000</code>.</li>
+              <li>Dale <strong>Imprimir</strong>: la web le manda el ZPL al servidor por <code>fetch</code> en segundo plano y la Zebra imprime. <strong>No se abre el diálogo de impresoras</strong> ni ninguna ventana; el resultado aparece en el recuadro de estado de la cola.</li>
+              <li>Imprime primero <strong>una fila</strong> de prueba (ej. 4 × R012) y revisa que las 4 salgan lado a lado, cada QR completo y centrado dentro de su etiqueta, antes de mandar la cola entera.</li>
+            </ol>
+            <div class="warn"><strong>Si marca error de conexión:</strong> revisa que el servidor esté corriendo en la desktop y usa el botón <strong>«Probar conexión»</strong> de la cola: le pregunta al servidor (<code>/salud</code>) sin imprimir nada. Si ni eso responde, es la red, la IP o el firewall de la desktop — no las etiquetas.</div>
+            <p style="margin:14px 0 0;font-size:14.5px;color:var(--muted)">¿Necesitas el código suelto? El botón <strong>ZPL</strong> genera el código nativo de Zebra en el mismo formato: <strong>filas de 800 × 200 puntos a 203 dpi = 100 × 25 mm</strong>, con 4 etiquetas de 200 × 200 por fila, para copiarlo o descargarlo como <code>.zpl</code>. Descargar el archivo no imprime nada por sí solo.</p>
+          </section>
+
+          <!-- PRINTER NETWORK -->
+          <section class="card help" style="margin-top:20px" aria-label="Datos de red de la Zebra">
+            <h2>Tu Zebra ZT231 en red</h2>
+            <div class="spec-strip" style="margin:10px 0 14px">
+              <span class="spec">Conexión: <b>Cableada (Wired)</b></span>
+              <span class="spec">IP: <b>192.168.2.81</b></span>
+              <span class="spec">Puerto ZPL: <b>9100</b></span>
+              <span class="spec">Máscara: <b>255.255.255.0</b></span>
+              <span class="spec">Gateway: <b>192.168.2.1</b></span>
+              <span class="spec">MAC: <b>60:95:32:35:4C:D4</b></span>
+            </div>
+            <p style="margin:0 0 10px">Desde esta web se imprime <strong>solo por Flask</strong>, con la misma conexión de tu página de Reimpresión:</p>
+            <ol>
+              <li>Al darle Imprimir, la web hace un <code>fetch</code> <strong>POST en segundo plano</strong> a <code>http://192.168.6.5:5000/imprimir_zpl</code> con el ZPL en JSON: <code>{"zpl": "^XA … ^XZ"}</code>.</li>
+              <li>El <strong>servidor Flask de la desktop</strong> recibe el ZPL y se lo manda a la Zebra — por red a <code>192.168.2.81:9100</code> o, si no llega, por <strong>USB</strong> — y responde <code>{"ok": true, "via": …}</code>.</li>
+              <li>La web muestra esa respuesta en pantalla. <strong>No se abre el diálogo de impresoras</strong>, ni una ventana nueva, ni el driver: imprimir es solo ese envío en segundo plano.</li>
+            </ol>
+            <p style="margin:10px 0 0">Por eso también puedes imprimir <strong>desde el celular</strong>: el celular solo le habla al servidor Flask por WiFi; la que imprime es la desktop, que es la que está conectada a la Zebra.</p>
+          </section>
+        </div>
+
+        <!-- PREVIEW -->
+        <aside class="card preview-zone" aria-label="Vista previa de la etiqueta">
+          <h2>Vista previa</h2>
+          <p class="hint">Ampliada para que la puedas revisar. Al imprimir sale en 25 × 25 mm exactos, de 4 en 4 por fila (página de 100 × 25 mm).</p>
+          <div class="stage">
+            <div class="ruler">◀ —— 25 mm —— ▶</div>
+            <div class="label-box" id="preview-box"></div>
+            <div class="cap" id="preview-cap">—</div>
+          </div>
+          <div class="preview-actions">
+            <button class="btn btn-primary" id="send-one" style="margin-top:0" type="button">🖨 Imprimir esta</button>
+            <button class="btn btn-ghost" id="zpl-one">⬇ ZPL de esta</button>
+          </div>
+          <button class="btn btn-ghost" id="copy-zpl-one" style="width:100%;margin-top:10px">Copiar ZPL de esta etiqueta</button>
+          <div class="zebra-status" id="zebra-status-one" role="status" aria-live="polite"></div>
+          <p class="hint" style="margin:8px 0 0">«Imprimir esta» también va <strong>vía Flask, en segundo plano</strong>: manda solo esta etiqueta al servidor de la desktop, sin abrir el diálogo de impresoras.</p>
+        </aside>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <script>
+      (function(){
+        "use strict";
+        var $ = function(id){ return document.getElementById(id); };
+        var state = { mode:"imei", queue:[], selected:-1, seq:0 };
+
+        /* ---------- QR (SVG, crisp for print) ---------- */
+        function qrSVG(text, px){
+          try{
+            var qr = qrcode(0, "M");
+            qr.addData(String(text));
+            qr.make();
+            var svg = qr.createSvgTag({ cellSize: 4, margin: 0, scalable: true });
+            var div = document.createElement("div");
+            div.innerHTML = svg;
+            var el = div.firstChild;
+            el.setAttribute("width", px); el.setAttribute("height", px);
+            el.style.width = px + (typeof px === "number" ? "px" : "");
+            return div.innerHTML;
+          }catch(e){
+            return '<span style="font-family:var(--mono);font-size:11px">[QR no disponible]</span>';
+          }
+        }
+        function qrSVGmm(text, mm){
+          try{
+            var qr = qrcode(0, "M");
+            qr.addData(String(text));
+            qr.make();
+            var div = document.createElement("div");
+            div.innerHTML = qr.createSvgTag({ cellSize: 4, margin: 0, scalable: true });
+            var el = div.firstChild;
+            el.setAttribute("width", mm + "mm"); el.setAttribute("height", mm + "mm");
+            el.style.width = mm + "mm"; el.style.height = mm + "mm";
+            return div.innerHTML;
+          }catch(e){ return ""; }
+        }
+
+        /* ---------- Label content builders ---------- */
+        // Screen preview (264px box)
+        function previewHTML(item){
+          if(item.type === "imei"){
+            return '<div class="qr">' + qrSVG(item.data, 168) + '</div>' +
+              '<div class="big-code" style="font-size:19px;margin-top:10px">' + item.data + '</div>';
+          }
+          if(item.type === "radio"){
+            // Misma geometría que el ZPL aprobado, escalada a la caja de 264px
+            // (200 dots = 264px): QR de 126 dots (166px) con su parte superior en
+            // y=12 dots (16px) y texto de 44 dots (58px) en y=150 dots (198px).
+            // Posicionamiento absoluto: el QR y el texto nunca se solapan.
+            var rlen = item.data.length;
+            var rfs = rlen <= 4 ? 58 : Math.max(30, Math.round(232 / rlen));
+            return '<div class="radio-face-s">' +
+              '<div class="qr">' + qrSVG(item.data, 166) + '</div>' +
+              '<div class="big-code" style="font-size:' + rfs + 'px">' + item.data + '</div></div>';
+          }
+          var len = item.data.replace(/\n/g," ").length;
+          var fs = len <= 12 ? 40 : len <= 24 ? 33 : len <= 40 ? 27 : 22;
+          return '<div class="note-text" style="font-size:' + fs + 'px">' + escapeHTML(item.data) + '</div>';
+        }
+        function escapeHTML(s){
+          return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+        }
+        function typeName(t){ return t === "imei" ? "IMEI" : t === "radio" ? "Radio" : "Notita"; }
+
+        /* ---------- ZPL (203 dpi: etiqueta 25mm = 200 dots; fila 100mm = 800 dots) ---------- */
+        function zplEscape(s){ return String(s).replace(/[\^~\\]/g, " "); }
+        // Fields for ONE label placed at horizontal offset xOff (0, 200, 400 or 600 dots)
+        function labelFieldsZPL(item, xOff, idx){
+          var out = "";
+          if(item.type === "imei"){
+            out += "^FO" + (38 + xOff) + ",10^BQN,2,4^FDQA," + zplEscape(item.data) + "^FS\n";
+            out += "^FO" + (5 + xOff) + ",148^A0N,20,13^FB190,1,0,C^FD" + zplEscape(item.data) + "^FS\n";
+          } else if(item.type === "radio"){
+            // Posiciones EXACTAS del ZPL aprobado por Noe (fila 100x25mm, ^PW800 ^LL200):
+            // QR ^BQN,2,6 en x = 40/260/470/670, y = 12; texto ^A0N,44,36 con
+            // ^FB190 centrado en x = 15/235/445/645, y = 150. Valen para cualquier código.
+            var qrX = [40, 260, 470, 670][idx || 0];
+            var txX = [15, 235, 445, 645][idx || 0];
+            out += "^FO" + qrX + ",12^BQN,2,6^FDQA," + zplEscape(item.data) + "^FS\n";
+            out += "^FO" + txX + ",150^A0N,44,36^FB190,1,0,C^FD" + zplEscape(item.data) + "^FS\n";
+          } else {
+            var lines = item.data.split("\n").filter(function(l){ return l.trim() !== ""; });
+            var longest = 0;
+            lines.forEach(function(l){ longest = Math.max(longest, l.trim().length); });
+            var fs = longest <= 8 ? 44 : longest <= 12 ? 34 : longest <= 17 ? 27 : 21;
+            var blockH = lines.length * (fs + 8);
+            var y = Math.max(6, Math.round((200 - blockH) / 2));
+            out += "^FO" + (8 + xOff) + "," + y + "^A0N," + fs + "," + Math.round(fs * 0.82) +
+                   "^FB184," + lines.length + ",8,C^FD" + zplEscape(lines.join("\\&")) + "^FS\n";
+          }
+          return out;
+        }
+        // One ^XA = one full row of up to 4 labels across the 100mm roll width
+        function rowZPL(chunk){
+          var out = "^XA\n^PW800\n^LL200\n^LH0,0\n";
+          chunk.forEach(function(item, idx){ out += labelFieldsZPL(item, idx * 200, idx); });
+          out += "^XZ";
+          return out;
+        }
+        // Group any list of labels into rows of 4, matching the ZPL row layout
+        function labelsZPL(items){
+          var rows = [];
+          for(var i = 0; i < items.length; i += 4) rows.push(rowZPL(items.slice(i, i + 4)));
+          return rows.join("\n");
+        }
+        // Back-compat name: a single label still exports as a one-row format
+        function labelZPL(item){ return labelsZPL([item]); }
+        function download(name, text){
+          var blob = new Blob([text], { type: "text/plain;charset=utf-8" });
+          var a = document.createElement("a");
+          a.href = URL.createObjectURL(blob);
+          a.download = name;
+          document.body.appendChild(a); a.click();
+          setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 400);
+        }
+        function toast(msg){
+          var t = $("toast"); t.textContent = msg; t.classList.add("show");
+          clearTimeout(t._h); t._h = setTimeout(function(){ t.classList.remove("show"); }, 2600);
+        }
+
+        /* ---------- Current draft (live preview) ---------- */
+        function draftItem(){
+          if(state.mode === "imei"){
+            var lines = $("imei-input").value.split(/\s+/).map(function(s){ return s.trim(); }).filter(Boolean);
+            var v = lines.length ? lines[0].replace(/\D/g,"") : "";
+            if(v.length !== 15) return null; // sin IMEI válido no hay etiqueta que imprimir
+            return { type:"imei", data: v };
+          }
+          if(state.mode === "radio"){
+            return { type:"radio", data: radioCode(parseInt($("radio-start").value,10) || 0) };
+          }
+          var txt = $("note-input").value.trim();
+          if(!txt) return null;
+          return { type:"nota", data: txt };
+        }
+        function radioCode(n){
+          var prefix = ($("radio-prefix").value || "R").toUpperCase();
+          var s = String(n);
+          while(s.length < 3) s = "0" + s;
+          return prefix + s;
+        }
+        function currentItem(){
+          if(state.selected >= 0 && state.queue[state.selected]) return state.queue[state.selected];
+          return draftItem();
+        }
+        function renderPreview(){
+          var item = currentItem();
+          // Los botones NUNCA se deshabilitan: si falta un dato válido, el clic
+          // responde con un mensaje claro en vez de "no hacer nada".
+          if(!item){
+            $("preview-box").classList.remove("radio-mode");
+            $("preview-box").innerHTML = '<div class="note-text" style="font-size:22px;color:#666;padding:0 12px">' +
+              (state.mode === "imei" ? "Escribe un IMEI de 15 dígitos para ver su QR aquí" : "Escribe el texto de la notita para verla aquí") + '</div>';
+            $("preview-cap").textContent = "Sin etiqueta todavía · 25 × 25 mm";
+            return;
+          }
+          $("preview-box").classList.toggle("radio-mode", item.type === "radio");
+          $("preview-box").innerHTML = previewHTML(item);
+          $("preview-cap").textContent =
+            (state.selected >= 0 ? "Etiqueta " + (state.selected + 1) + " de la cola · " : "Borrador · ") +
+            typeName(item.type) + " · 25 × 25 mm" +
+            (item.total > 1 ? " · copia " + item.copy + " de " + item.total + " (iguales)" : "");
+        }
+
+        /* ---------- Queue ---------- */
+        function renderQueue(){
+          var list = $("queue-list");
+          list.innerHTML = "";
+          $("queue-empty").style.display = state.queue.length ? "none" : "block";
+          $("queue-count").textContent = state.queue.length + (state.queue.length === 1 ? " etiqueta" : " etiquetas") +
+            (state.queue.length ? " · " + Math.ceil(state.queue.length / 4) + (Math.ceil(state.queue.length / 4) === 1 ? " fila" : " filas") + " de 4" : "");
+          state.queue.forEach(function(item, i){
+            var li = document.createElement("li");
+            var btn = document.createElement("button");
+            btn.className = "q-item"; btn.type = "button";
+            btn.setAttribute("aria-current", i === state.selected ? "true" : "false");
+            var thumb = item.type === "nota"
+              ? '<span class="mini-note">' + escapeHTML(item.data) + '</span>'
+              : '<span class="qr">' + qrSVG(item.data, 44) + '</span>';
+            var copyNote = item.total > 1 ? " · copia " + item.copy + " de " + item.total : "";
+            btn.innerHTML = '<span class="q-thumb">' + thumb + '</span>' +
+              '<span class="q-meta"><span class="t">' + typeName(item.type) + '</span><br />' +
+              '<span class="s">' + escapeHTML(item.data.replace(/\n/g, " · ")) + copyNote + '</span></span>' +
+              '<span class="q-badge">25×25</span>';
+            btn.addEventListener("click", function(){ state.selected = i; renderQueue(); renderPreview(); });
+            var del = document.createElement("button");
+            del.className = "q-del"; del.type = "button"; del.textContent = "×";
+            del.setAttribute("aria-label", "Quitar etiqueta " + (i + 1));
+            del.addEventListener("click", function(ev){
+              ev.stopPropagation();
+              state.queue.splice(i, 1);
+              if(state.selected >= state.queue.length) state.selected = state.queue.length - 1;
+              renderQueue(); renderPreview();
+            });
+            li.appendChild(btn);
+            btn.appendChild(del);
+            list.appendChild(li);
+          });
+        }
+        function addItems(items){
+          items.forEach(function(it){ state.queue.push(it); });
+          state.selected = state.queue.length - 1;
+          renderQueue(); renderPreview();
+          toast(items.length + (items.length === 1 ? " etiqueta agregada" : " etiquetas agregadas") + " a la cola");
+        }
+        function copiesOf(id){
+          var n = parseInt($(id).value, 10);
+          if(isNaN(n) || n < 1) n = 1;
+          return Math.min(n, 50);
+        }
+        function expandCopies(item, n){
+          var arr = [];
+          for(var i = 0; i < n; i++) arr.push({ type:item.type, data:item.data });
+          return arr;
+        }
+
+        /* ---------- Add handlers ---------- */
+        $("imei-add").addEventListener("click", function(){
+          var raw = $("imei-input").value.split(/[\s,;]+/).map(function(s){ return s.trim(); }).filter(Boolean);
+          var msg = $("imei-msg");
+          if(!raw.length){ msg.className = "msg err"; msg.textContent = "Escribe o pega al menos un IMEI."; return; }
+          var valid = [], bad = [];
+          raw.forEach(function(s){
+            var d = s.replace(/\D/g, "");
+            if(d.length === 15) valid.push(d); else bad.push(s);
+          });
+          if(bad.length){
+            msg.className = "msg err";
+            msg.textContent = "Revisa: " + bad.join(", ") + " — un IMEI tiene 15 dígitos.";
+            if(!valid.length) return;
+          } else { msg.className = "msg ok"; msg.textContent = valid.length + " IMEI válidos."; }
+          var items = [];
+          valid.forEach(function(d){ items = items.concat(expandCopies({ type:"imei", data:d }, copiesOf("imei-copies"))); });
+          addItems(items);
+        });
+
+        function radioCopies(code, n){
+          var arr = [];
+          for(var j = 0; j < n; j++) arr.push({ type:"radio", data: code, copy: j + 1, total: n });
+          return arr;
+        }
+        $("radio-add").addEventListener("click", function(){
+          var start = parseInt($("radio-start").value, 10);
+          var count = parseInt($("radio-count").value, 10);
+          var msg = $("radio-msg");
+          if(isNaN(start) || isNaN(count) || count < 1){ msg.className = "msg err"; msg.textContent = "Revisa el número inicial y cuántos necesitas."; return; }
+          count = Math.min(count, 200);
+          var per = copiesOf("radio-copies");
+          var items = [];
+          for(var i = 0; i < count; i++){
+            items = items.concat(radioCopies(radioCode(start + i), per));
+          }
+          msg.className = "msg ok";
+          msg.textContent = "Serie " + radioCode(start) + " a " + radioCode(start + count - 1) + " agregada: " +
+            per + " iguales por radio (" + items.length + " etiquetas en total).";
+          addItems(items);
+        });
+
+        $("radio-test").addEventListener("click", function(){
+          var start = parseInt($("radio-start").value, 10);
+          var msg = $("radio-msg");
+          if(isNaN(start)){ msg.className = "msg err"; msg.textContent = "Revisa el número inicial."; return; }
+          var code = radioCode(start);
+          msg.className = "msg ok";
+          msg.textContent = "Prueba lista: 4 × " + code + " en la cola. Imprímelas y revisa el QR.";
+          addItems(radioCopies(code, 4));
+        });
+
+        $("note-add").addEventListener("click", function(){
+          var txt = $("note-input").value.trim();
+          if(!txt){ toast("Escribe el texto de la notita primero"); return; }
+          addItems(expandCopies({ type:"nota", data: txt }, copiesOf("note-copies")));
+        });
+
+        /* Note chips */
+        Array.prototype.forEach.call(document.querySelectorAll("#note-chips .chip"), function(chip){
+          chip.addEventListener("click", function(){
+            $("note-input").value = chip.getAttribute("data-note");
+            Array.prototype.forEach.call(document.querySelectorAll("#note-chips .chip"), function(c){ c.setAttribute("aria-pressed","false"); });
+            chip.setAttribute("aria-pressed", "true");
+            renderPreview();
+          });
+        });
+
+        /* ---------- Tabs ---------- */
+        Array.prototype.forEach.call(document.querySelectorAll(".tab"), function(tab){
+          tab.addEventListener("click", function(){
+            state.mode = tab.getAttribute("data-mode");
+            state.selected = -1;
+            Array.prototype.forEach.call(document.querySelectorAll(".tab"), function(t){
+              t.setAttribute("aria-selected", t === tab ? "true" : "false");
+            });
+            ["imei","radio","nota"].forEach(function(m){
+              $("panel-" + m).hidden = m !== state.mode;
+            });
+            renderQueue(); renderPreview();
+          });
+        });
+
+        /* Live preview on typing */
+        ["imei-input","radio-prefix","radio-start","note-input"].forEach(function(id){
+          $(id).addEventListener("input", function(){ state.selected = -1; renderQueue(); renderPreview(); });
+        });
+
+
+        /* ---------- ZPL actions ---------- */
+        $("zpl-one").addEventListener("click", function(){
+          var item = currentItem();
+          if(!item){ toast("Primero escribe un dato válido"); return; }
+          var name = item.type === "nota" ? "notita.zpl" : "etiqueta-" + item.data.replace(/[^\w-]+/g,"_") + ".zpl";
+          download(name, labelZPL(item));
+          toast("ZPL descargado: " + name);
+        });
+        $("copy-zpl-one").addEventListener("click", function(){
+          var cur = currentItem();
+          if(!cur){ toast("Primero escribe un dato válido"); return; }
+          var zpl = labelZPL(cur);
+          if(navigator.clipboard && navigator.clipboard.writeText){
+            navigator.clipboard.writeText(zpl).then(function(){ toast("ZPL copiado — pégalo donde lo necesites"); },
+              function(){ toast("No se pudo copiar; usa el botón de descargar ZPL"); });
+          } else { toast("Tu navegador no dejó copiar; usa el botón de descargar ZPL"); }
+        });
+        $("zpl-all").addEventListener("click", function(){
+          if(!state.queue.length){ toast("La cola está vacía"); return; }
+          download("cola-etiquetas.zpl", labelsZPL(state.queue));
+          toast("ZPL de la cola descargado (" + state.queue.length + " etiquetas en " + Math.ceil(state.queue.length / 4) + " filas de 4)");
+        });
+
+        /* ---------- Impresión vía Flask (segundo plano, sin diálogo) ----------
+           La misma conexión de tu página de Reimpresión: la web hace un
+           fetch POST con JSON al servidor Flask de la desktop
+           (http://192.168.6.5:5000/imprimir_zpl) y muestra la respuesta
+           aquí mismo. Ningún botón de esta página abre el diálogo de
+           impresoras del navegador: imprimir es solo este fetch. */
+        function flaskBase(){
+          var base = ($("zebra-server").value || "").trim().replace(/\/+$/, "");
+          if(base && !/^https?:\/\//i.test(base)) base = "http://" + base;
+          return base;
+        }
+        function makeStatus(id){
+          return function(kind, text){
+            var st = $(id);
+            if(!st) return;
+            st.className = "zebra-status show " + kind;
+            st.textContent = text;
+          };
+        }
+        var setZebraStatus = makeStatus("zebra-status");
+        var setOneStatus = makeStatus("zebra-status-one");
+        function sendViaFlask(items, btn, setStatus, emptyMsg){
+          if(!items.length){
+            setStatus("err", emptyMsg);
+            toast("No hay etiquetas para imprimir");
+            return;
+          }
+          var base = flaskBase();
+          if(!base){
+            setStatus("err", "Escribe la dirección del servidor, por ejemplo http://192.168.6.5:5000");
+            return;
+          }
+          var url = base + "/imprimir_zpl";
+          var zpl = labelsZPL(items);
+          var count = items.length;
+          var rows = Math.ceil(count / 4);
+          var originalText = btn.textContent;
+          btn.disabled = true;
+          btn.textContent = "⏳ Enviando…";
+          setStatus("sending", "Enviando " + count + (count === 1 ? " etiqueta" : " etiquetas") + " (" + rows + (rows === 1 ? " fila" : " filas") + ") al servidor Flask en " + base + ", en segundo plano…");
+          fetch(url, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ zpl: zpl })
+          }).then(function(res){
+            return res.text().then(function(txt){
+              var data = null;
+              try{ data = JSON.parse(txt); }catch(e){ data = null; }
+              return { res: res, data: data, txt: txt };
+            });
+          }).then(function(result){
+            btn.disabled = false;
+            btn.textContent = originalText;
+            if(result.data && result.data.ok){
+              var via = String(result.data.via || "");
+              var viaText;
+              if(/^usb/i.test(via)) viaText = "por USB (" + via + ")";
+              else if(/^red/i.test(via)) viaText = "por red (" + via + ")";
+              else if(via) viaText = "vía " + via;
+              else viaText = "correctamente";
+              setStatus("ok", "✅ Impreso en la Zebra " + viaText + ": " + count + (count === 1 ? " etiqueta" : " etiquetas") + " en " + rows + (rows === 1 ? " fila" : " filas") + ".");
+              toast("Impreso en la Zebra " + viaText);
+            } else if(result.data && result.data.error){
+              setStatus("err", "❌ El servidor Flask respondió un error: " + result.data.error);
+              toast("El servidor Zebra marcó error");
+            } else if(!result.res.ok){
+              setStatus("err", "❌ El servidor Flask respondió HTTP " + result.res.status + ". Revisa que el servidor Zebra esté corriendo en la desktop." + (result.txt ? " Detalle: " + result.txt.slice(0, 200) : ""));
+              toast("El servidor Zebra no respondió bien");
+            } else {
+              setStatus("err", "❌ Respuesta inesperada del servidor Flask." + (result.txt ? " Detalle: " + result.txt.slice(0, 200) : ""));
+              toast("Respuesta inesperada del servidor Zebra");
+            }
+          }).catch(function(err){
+            btn.disabled = false;
+            btn.textContent = originalText;
+            var detail = err && err.message ? err.message : String(err);
+            setStatus("err", "❌ No se pudo conectar con el servidor Flask en " + url + ". Revisa que el servidor esté corriendo en la desktop, que estés en el mismo WiFi y que la dirección de arriba sea la correcta. Detalle: " + detail);
+            toast("No se pudo conectar con el servidor Zebra");
+          });
+        }
+        $("send-zebra").addEventListener("click", function(){
+          sendViaFlask(state.queue, $("send-zebra"), setZebraStatus,
+            "La cola está vacía: primero agrega etiquetas (IMEI, serie de radios o notita) y vuelve a darle Imprimir.");
+        });
+        $("send-one").addEventListener("click", function(){
+          var it = currentItem();
+          if(!it){
+            setOneStatus("err", "Primero escribe un dato válido (un IMEI de 15 dígitos o el texto de la notita) para poder imprimir esta etiqueta.");
+            toast("Primero escribe un dato válido");
+            return;
+          }
+          sendViaFlask([it], $("send-one"), setOneStatus, "No hay etiqueta para imprimir.");
+        });
+        $("test-flask").addEventListener("click", function(){
+          var btn = $("test-flask");
+          var base = flaskBase();
+          if(!base){
+            setZebraStatus("err", "Escribe la dirección del servidor, por ejemplo http://192.168.6.5:5000");
+            return;
+          }
+          var originalText = btn.textContent;
+          btn.disabled = true;
+          btn.textContent = "⏳ Probando…";
+          setZebraStatus("sending", "Preguntando al servidor Flask en " + base + "/salud …");
+          fetch(base + "/salud", { method: "GET" }).then(function(res){
+            return res.text().then(function(txt){
+              var data = null;
+              try{ data = JSON.parse(txt); }catch(e){ data = null; }
+              return { res: res, data: data, txt: txt };
+            });
+          }).then(function(result){
+            btn.disabled = false;
+            btn.textContent = originalText;
+            if(result.data && result.data.ok){
+              setZebraStatus("ok", "✅ Servidor Flask conectado en " + base + " (Zebra en " + (result.data.zebra_ip || "192.168.2.81") + ":" + (result.data.zebra_puerto || 9100) + ", con respaldo por USB). Ya puedes darle Imprimir.");
+              toast("Servidor Flask conectado");
+            } else {
+              setZebraStatus("err", "❌ El servidor respondió HTTP " + result.res.status + " en /salud." + (result.txt ? " Detalle: " + result.txt.slice(0, 200) : ""));
+            }
+          }).catch(function(err){
+            btn.disabled = false;
+            btn.textContent = originalText;
+            var detail = err && err.message ? err.message : String(err);
+            setZebraStatus("err", "❌ Sin conexión con el servidor Flask en " + base + "/salud. Revisa que el servidor esté corriendo en la desktop, que estés en el mismo WiFi y que la dirección sea la correcta. Detalle: " + detail);
+            toast("Sin conexión con el servidor Flask");
+          });
+        });
+        $("queue-clear").addEventListener("click", function(){
+          state.queue = []; state.selected = -1;
+          renderQueue(); renderPreview();
+          toast("Cola vaciada");
+        });
+
+
+        renderQueue();
+        renderPreview();
+      })();
+    </script>
+  </body>
+</html>
